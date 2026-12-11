@@ -1,0 +1,19 @@
+{
+  "id": "prompt-enhancement",
+  "name": "提示词优化",
+  "version": "1.1.1",
+  "description": "点击输入框 + 右侧的魔法棒优化草稿，支持独立模型、可选上文、取消与还原；结果不会自动发送。",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": [
+    "prompt-enhancement.js"
+  ],
+  "permissions": {
+    "routes": []
+  },
+  "backend": {
+    "script": "backend/main.mjs"
+  },
+  "repository": "pbeenigg/pfor-codex-prompt"
+}
